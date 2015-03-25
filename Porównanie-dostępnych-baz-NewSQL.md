@@ -14,4 +14,10 @@ Ostatnio jednak na scenie zarządzania bazami danych pojawiało się nowe rozwi�
 
 ## NewSQL
 
-Jest to nowa klasa Systemów Zarządzania Relacyjnymi Bazami Danych dostarczająca wydajności i skalowalności niezbędnej w systemach klasy OLTP. Systemy te zamiast rezygnować z gwarancji oferowancyh przez istniejące systemy, proponują rozwiązanie problemu wydajnosci bazy danych poprzez lepsze wykorzystanie coraz bardziej dostępnej pamięci ram jak również przeniesienie silnika bazy danych oraz damych danych do środowiska rozproszonego
+Jest to nowa klasa Systemów Zarządzania Relacyjnymi Bazami Danych dostarczająca wydajności i skalowalności niezbędnej w systemach klasy OLTP. Systemy te zamiast rezygnować z gwarancji oferowancyh przez istniejące systemy, proponują rozwiązanie problemu wydajnosci bazy danych poprzez lepsze wykorzystanie coraz bardziej dostępnej pamięci ram jak również przeniesienie silnika bazy danych oraz danych do środowiska rozproszonego.
+Wykorzostanie tehcnologii takich jako shared nothing clutering, in memory storage pozwala znacznie poprawić wyjdaność tych systemów. 
+
+Przedstawicielami tej nowej technologi posidającymi darmowe wersje są następujące rozwiązania:
+* NuoDB ([Home](http://www.nuodb.com/explore/newsql-cloud-database-product))
+* Infinitum ([Home](http://infinitumdb.com/))
+* MySQL(With TokuDB )
