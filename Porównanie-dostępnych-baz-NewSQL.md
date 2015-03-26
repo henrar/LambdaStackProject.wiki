@@ -20,4 +20,5 @@ Wykorzostanie tehcnologii takich jako shared nothing clutering, in memory storag
 Przedstawicielami tej nowej technologi posidającymi darmowe wersje są następujące rozwiązania:
 * NuoDB ([Home](http://www.nuodb.com/explore/newsql-cloud-database-product))
 * Infinitum ([Home](http://infinitumdb.com/))
-* MySQL(With TokuDB )
+* MySQL Cluster( with TokuDB [Home](http://www.tokutek.com/tokudb-for-mysql/) )
+* MariaDB 
