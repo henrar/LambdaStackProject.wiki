@@ -12,3 +12,7 @@ The speed layer supports computing real-time analytics on fast-moving data as it
 This layer caches results from batch-layer computations so they are immediately available to answer queries. Computing batch layer queries can take time. Periodically, these analytics are re-computed and the cached results are refreshed in the serving layer.
 
 Koncepcją jaką wprowadza niniejszy projekt jest ujednolicenie tego systemu i połączenie jego funkcjonalnosci w jedno.  Wykorzystując technologię Apache Spark możemy połączyć warstwy Speed oraz w Batch  w jeden system. Zadanie to znacznie ułatwi wykorzystanie bazy danych klasy NewSQL, która dostarczy niezawodnosci w funkcjonowaniu systemu oraz pozwoli pozbyć się warstwy serving ze względu na pełne wsparcie dla zapytań SQL
+
+Nowa arhitektura
+
+![Arhitecture](https://github.com/Henrar/LambdaStackProject/blob/master/LamdbaArch.gif)
