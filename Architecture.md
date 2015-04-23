@@ -15,4 +15,6 @@ Koncepcją jaką wprowadza niniejszy projekt jest ujednolicenie tego systemu i p
 
 Nowa arhitektura
 
+![Arch](https://github.com/Henrar/LambdaStackProject/blob/master/TPOverview.gif)
+
 ![Arhitecture](https://github.com/Henrar/LambdaStackProject/blob/master/LamdbaArch.gif)
