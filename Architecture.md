@@ -19,4 +19,6 @@ Nowa arhitektura
 
 ![Arch](https://github.com/Henrar/LambdaStackProject/blob/master/TPOverviewDF.gif)
 
+![Arch](https://github.com/Henrar/LambdaStackProject/blob/master/TPDetails.gif)
+
 ![Arhitecture](https://github.com/Henrar/LambdaStackProject/blob/master/LamdbaArch.gif)
