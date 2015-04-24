@@ -1,7 +1,6 @@
 # Założenia po spotkaniu
-1. Testy integracyjne zostaną napisane w Ruby (Chef jest bardzo komplikujący projekt)
-2. Baza danych, która będzie wykorzystana to nuoDB
+1. Opisane wymagań
+2. Wykres architektury
+3. Za pomocą Spark streaming wysyłać dane do Sparka (problematyczne, ale walczymy z tym).
 
 # Kolejne kroki
-1. Instalacja oprogramowania na maszynach
-2. Projekt systemu
