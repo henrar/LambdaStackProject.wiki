@@ -11,5 +11,5 @@ By means of Forntend user chooses users and tags that are to be traced. The fron
 
 Sprak should deteck that theese data are in place. When that happens it should start processing latest tweets of monitored users periodically, looking or counting occurences of keywords. Spark should then count the precentage of keyword uses in all present categories.
 
-This ERD Model conretizes the data model.  All attributes are not null,  underlined attributes are uniqe
+This ERD Model provides bit deeper description of data model  All attributes are not null,  underlined attributes are uniqe
 ![ERD](https://github.com/Henrar/LambdaStackProject/blob/master/DBModel/ERD.jpg)
