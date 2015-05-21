@@ -1,0 +1,1 @@
+The project will manage data described in this data model
