@@ -1,6 +1,6 @@
 TEST CONFIGURATION:
 As was agrred during meeting we need two configurations to perform tests on: the weaker and the stronger one.
-The weaker one is the one we currently use, it has 1 master and 1 slave. The new machine should have 1 master and 3 slaves.
+The weaker one is the one we currently use, it has 1 master and 1 worker. The new machine should have 1 master and 3 workers.
 
 These tests should measure time in which DB responds to queries in order to check if our solution is viable in Big Data scenarios. The results should be then used to generate graph.
 
